@@ -3,7 +3,7 @@
 Summary:	Pure-Python PDF toolkit
 Name:		python-pypdf2
 Version:	1.26.0
-Release:	1
+Release:	2
 Source0:	http://pybrary.net/%{module}/%{module}-%{version}.tar.gz
 License:	BSD
 Group:		Development/Python
